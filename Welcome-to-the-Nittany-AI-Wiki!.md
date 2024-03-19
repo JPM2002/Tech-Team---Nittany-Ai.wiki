@@ -1,5 +1,3 @@
-# Welcome to the Nittany AI Wiki!
-
 Hello and welcome to our wiki! This wiki is designed as a comprehensive guide for students and members of the Nittany AI Student Society interested in diving into the world of Machine Learning (ML) and Artificial Intelligence (AI) development.
 
 ## Explore, Learn, Innovate
