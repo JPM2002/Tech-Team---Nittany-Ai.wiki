@@ -12,7 +12,7 @@
 * [Resource Library](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Resource-Library)[Not done]
 
 ## Topics in AI
-* [Fundamental Concepts](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Fundamental-Concepts)[Not done]
+* [Fundamental Concepts](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Fundamental-Concepts-of-AI-and-ML)[Done]
 * [Data Preprocessing](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Data-Preprocessing)[Not done]
 * [Neural Network Design](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Neural-Network-Design)[Not done]
 * [Machine Learning Models](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Machine-Learning-Models)[Not done]
