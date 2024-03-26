@@ -13,9 +13,9 @@
 
 ## Topics in AI
 * [Fundamental Concepts](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Fundamental-Concepts-of-AI-and-ML)[Done]
-* [Data Preprocessing](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Data-Preprocessing)[Not done]
-* [Neural Network Design](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Neural-Network-Design)[Not done]
-* [Machine Learning Models](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Machine-Learning-Models)[Not done]
+* [Data Preprocessing](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Data-Preprocessing[Done]
+* [Neural Network Design](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/)[Not done]
+* [Machine Learning Models](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/)[Not done]
 * [Deep Learning Applications](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Deep-Learning-Applications)[Not done]
 * [Natural Language Processing](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Natural-Language-Processing)[Not done]
 * [Computer Vision](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Computer-Vision)[Not done]
