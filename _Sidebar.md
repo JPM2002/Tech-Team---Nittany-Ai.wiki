@@ -16,7 +16,7 @@
 * [Data Preprocessing](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Data-Preprocessing)[Done]
 * [Neural Network Design](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Neural-Network-Design)[Done]
 * [Machine Learning Models](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Machine-Learning-Models)[Done]
-* [Deep Learning Applications](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Deep-Learning-Applications)[Not done]
+* [Deep Learning Applications](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Deep-Learning-Applications)[Done]
 * [Natural Language Processing](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Natural-Language-Processing)[Not done]
 * [Computer Vision](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Computer-Vision)[Not done]
 
