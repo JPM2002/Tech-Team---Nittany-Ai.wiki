@@ -2,8 +2,6 @@
 * [Home](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki)
 * [About](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/About)
 * [Getting Started with AI and ML](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Getting-Started-with-AI-and-ML)[Not done]
-* [Contribution Guidelines](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Contribution-Guidelines)[Not done]
-* [Community Support](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Community-Support)[Not done]
 * [Project Showcase](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Project-Showcase)[Not done]
 
 ## Git Hub
@@ -11,8 +9,7 @@
 
 ## Learning Resources
 * [Getting Started Guides](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Getting-Started-Guides)[Not done]
-* [Tutorials and How-Tos](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Tutorials-and-How‐Tos)
-* [Resource Library](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Resource-Library)[Not done]
+* [Tutorials and How-Tos](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Tutorials-and-How‐Tos)>* [Resource Library](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Resource-Library)[Not done]
 
 ## Topics in AI
 * [Fundamental Concepts](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Fundamental-Concepts-of-AI-and-ML)
