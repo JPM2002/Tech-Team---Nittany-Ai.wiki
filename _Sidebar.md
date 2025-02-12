@@ -6,6 +6,9 @@
 * [Community Support](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Community-Support)[Not done]
 * [Project Showcase](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Project-Showcase)[Not done]
 
+## Git Hub
+* [GitHub Basics](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Basic-Git-Commands)
+
 ## Learning Resources
 * [Getting Started Guides](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Getting-Started-Guides)[Not done]
 * [Tutorials and How-Tos](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Tutorials-and-How‐Tos)[Done]
