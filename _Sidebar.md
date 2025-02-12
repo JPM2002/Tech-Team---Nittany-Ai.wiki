@@ -1,6 +1,6 @@
 # Main Menu
 * [Home](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki)
-* [About](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/About)[Not done]
+* [About](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/About)
 * [Getting Started with AI and ML](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Getting-Started-with-AI-and-ML)[Not done]
 * [Contribution Guidelines](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Contribution-Guidelines)[Not done]
 * [Community Support](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Community-Support)[Not done]
