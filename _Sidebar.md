@@ -9,7 +9,8 @@
 
 ## Learning Resources
 * [Getting Started Guides](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Getting-Started-Guides)[Not done]
-* [Tutorials and How-Tos](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Tutorials-and-How‐Tos)>* [Resource Library](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Resource-Library)[Not done]
+* [Tutorials and How-Tos](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Tutorials-and-How‐Tos)
+* [Resource Library](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Resource-Library)[Not done]
 
 ## Topics in AI
 * [Fundamental Concepts](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Fundamental-Concepts-of-AI-and-ML)
