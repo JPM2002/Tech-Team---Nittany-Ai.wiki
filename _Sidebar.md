@@ -11,15 +11,15 @@
 
 ## Learning Resources
 * [Getting Started Guides](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Getting-Started-Guides)[Not done]
-* [Tutorials and How-Tos](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Tutorials-and-How‐Tos)[Done]
+* [Tutorials and How-Tos](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Tutorials-and-How‐Tos)
 * [Resource Library](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Resource-Library)[Not done]
 
 ## Topics in AI
-* [Fundamental Concepts](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Fundamental-Concepts-of-AI-and-ML)[Done]
-* [Data Preprocessing](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Data-Preprocessing)[Done]
-* [Neural Network Design](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Neural-Network-Design)[Done]
-* [Machine Learning Models](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Machine-Learning-Models)[Done]
-* [Deep Learning Applications](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Deep-Learning-Applications)[Done]
+* [Fundamental Concepts](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Fundamental-Concepts-of-AI-and-ML)
+* [Data Preprocessing](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Data-Preprocessing)
+* [Neural Network Design](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Neural-Network-Design)
+* [Machine Learning Models](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Machine-Learning-Models)
+* [Deep Learning Applications](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Deep-Learning-Applications)
 * [Natural Language Processing](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Natural-Language-Processing)[Not done]
 * [Computer Vision](https://github.com/NittanyAiAlliance/AI-Wiki/wiki/Computer-Vision)[Not done]
 
