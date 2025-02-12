@@ -1,3 +1,5 @@
+[GitHub Basics: Basic Git Commands](https://github.com/JPM2002/Tech-Team---Nittany-Ai/wiki/Basic-Git-Commands)
+
 Hello and welcome to our wiki! This wiki is designed as a comprehensive guide for students and members of the Nittany AI Student Society interested in diving into the world of Machine Learning (ML) and Artificial Intelligence (AI) development.
 
 ## Explore, Learn, Innovate
