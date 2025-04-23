@@ -1,6 +1,6 @@
 # ☀️ Summer 2025 AI/ML Student Resource Guide
 
-Welcome to your curated guide for **Summer 2025**! This guide is tailored for **U.S.-based students** who have completed a Machine Learning Bootcamp and are looking to develop skills and build a portfolio. We've organized key resources into categories with direct links, brief descriptions, and examples. Use these to keep learning, create impressive projects, stay on top of AI trends, and showcase your work.
+Welcome to your curated guide for **Summer 2025**! This guide is tailored for **students** who have completed a Machine Learning Bootcamp and are looking to develop skills and build a portfolio. We've organized key resources into categories with direct links, brief descriptions, and examples. Use these to keep learning, create impressive projects, stay on top of AI trends, and showcase your work.
 
 ---
 
